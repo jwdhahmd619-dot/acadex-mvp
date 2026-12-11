@@ -1,4 +1,0 @@
-.env
-acadex.db
-outputs/
-__pycache__/
